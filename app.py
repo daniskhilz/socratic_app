@@ -650,7 +650,7 @@ def render_progress_tab() -> None:
 
 def main() -> None:
     """Page layout."""
-    st.set_page_config(page_title=":material/school: Socratic AI Tutor",page_icon=":material/school:", layout="wide")
+    st.set_page_config(page_title="Socratic AI Tutor",page_icon=":material/school:", layout="wide")
     init_state()
     st.markdown(CSS, unsafe_allow_html=True)
     render_sidebar()
