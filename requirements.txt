@@ -1,0 +1,7 @@
+streamlit==1.68.0
+openai==3.66.0
+anthropic==2.19.0
+google-genai==3.8.0
+pypdf==7.3.1
+pandas==3.1.2
+matplotlib==3.11.2
